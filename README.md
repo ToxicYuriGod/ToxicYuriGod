@@ -27,7 +27,10 @@
 <h6 align="center">
 
  <p align="center">$\color{#725742}{\textsf{𐔌  ,,  ɱαԃʂ 𐂯 16  ⋮ ʂԋҽ/ƚԋҽყ .⠀}}$
+
+
+    
  
 
-<p align="center"><img src="https://file.garden/arshBdKMYgHsenuM/Untitled603_20261229175401.png" width="300" />
+
 
