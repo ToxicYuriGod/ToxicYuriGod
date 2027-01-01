@@ -3,7 +3,7 @@
 
 
 
-   <p align="center">$\color{#725742}{\textsf{𐔌 ᩧ ຼ  ˳ "𝘰𝘩 𝘥𝘶𝘵𝘤𝘩, 𝘪 𝘨𝘢𝘷𝘦 𝘺𝘰𝘶 𝘦𝘷𝘦𝘳𝘺𝘵𝘩𝘪𝘯𝘨 𝘪 𝘩𝘢𝘥." ◞ ؛ ଓ}}$
+   <p align="center">$\color{#642929}{\textsf{𐔌 ᩧ ຼ  ˳ "𝘰𝘩 𝘥𝘶𝘵𝘤𝘩, 𝘪 𝘨𝘢𝘷𝘦 𝘺𝘰𝘶 𝘦𝘷𝘦𝘳𝘺𝘵𝘩𝘪𝘯𝘨 𝘪 𝘩𝘢𝘥." ◞ ؛ ଓ}}$
 
 
   <p align="center"> 
@@ -26,7 +26,7 @@
 
 <h6 align="center">
 
- <p align="center">$\color{#725742}{\textsf{𐔌  ,,  ɱαԃʂ 𐂯 16  ⋮ ʂԋҽ/ƚԋҽყ .⠀}}$
+ <p align="center">$\color{#642929}{\textsf{𐔌  ,,  ɱαԃʂ 𐂯 16  ⋮ ʂԋҽ/ƚԋҽყ .⠀}}$
 
 
     
