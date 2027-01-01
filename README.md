@@ -19,7 +19,7 @@
 
 <p align="center"><img src="https://file.garden/arshBdKMYgHsenuM/Untitled630_20270101154559.png" width="550" />
 
-<p align="center"> <a href="https://tellauntrhody.atabook.org/">           𓏵  my ata゛   </a><a href="https://github.com/KALIbugGgg">           my waifu ゛ <a href="https://ashleygrahamyuri.straw.page">                straw゛ </a><a href="https://pronouns.cc/@TOXICYURIGOD">prns . 𐂯
+<p align="center"> <a href="https://tellauntrhody.atabook.org/">           𓏵  my ata゛  </a><a href="https://github.com/KALIbugGgg">        my waifu ゛ <a </a><a href="https://pronouns.cc/@TOXICYURIGOD">prns . 𐂯
 </a>   
 
 
