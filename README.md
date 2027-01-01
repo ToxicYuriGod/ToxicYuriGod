@@ -22,7 +22,7 @@
 </a>   
 
 
-<p align="center"><img src="https://file.garden/arshBdKMYgHsenuM/Untitled614_20261229180720.png" width="260" />
+<p align="center">
 
 <h6 align="center">
 
