@@ -1,4 +1,4 @@
-<p align="center"><img src="https://file.garden/arshBdKMYgHsenuM/Untitled610_20261229180310.png" width="100" />
+<p align="center"> 
 
 
 
@@ -16,7 +16,7 @@
 </p>
 
 
-<p align="center"><img src="https://file.garden/arshBdKMYgHsenuM/Untitled601_20261229175214.png" width="550" />
+<p align="center"><img src="https://file.garden/arshBdKMYgHsenuM/Untitled630_20270101154559.png" width="550" />
 
 <p align="center"> <a href="https://tellauntrhody.atabook.org/">             my ata゛   </a><a href="https://github.com/KaliIsLost">           my waifu ゛ <a href="https://ashleygrahamyuri.straw.page">                straw゛ </a><a href="https://pronouns.cc/@TOXICYURIGOD">prns .
 </a>   
